@@ -1,0 +1,242 @@
+"C:\Users\Пользователь\Desktop\2 course\АДиИИ практика\lesson3_homework\.venv\Scripts\python.exe" "C:\Users\Пользователь\Desktop\2 course\АДиИИ практика\lesson3_homework\homework_width_experiments.py"
+device=cpu, quick=False
+mnist: train=51000 val=9000 test=10000, input=784
+mnist epoch 1/8 train 0.927 val 0.922 test 0.924
+mnist epoch 2/8 train 0.947 val 0.941 test 0.943
+mnist epoch 3/8 train 0.961 val 0.952 test 0.955
+mnist epoch 4/8 train 0.963 val 0.955 test 0.956
+mnist epoch 5/8 train 0.971 val 0.961 test 0.962
+mnist epoch 6/8 train 0.977 val 0.964 test 0.965
+mnist epoch 7/8 train 0.976 val 0.961 test 0.965
+mnist epoch 8/8 train 0.983 val 0.968 test 0.967
+WIDTH narrow | params=53018 val=0.968 test=0.967
+mnist epoch 1/8 train 0.957 val 0.949 test 0.952
+mnist epoch 2/8 train 0.974 val 0.965 test 0.966
+mnist epoch 3/8 train 0.980 val 0.968 test 0.970
+mnist epoch 4/8 train 0.978 val 0.969 test 0.966
+mnist epoch 5/8 train 0.988 val 0.974 test 0.973
+mnist epoch 6/8 train 0.993 val 0.979 test 0.976
+mnist epoch 7/8 train 0.988 val 0.974 test 0.972
+mnist epoch 8/8 train 0.992 val 0.976 test 0.975
+WIDTH medium | params=242762 val=0.979 test=0.976
+mnist epoch 1/8 train 0.970 val 0.963 test 0.966
+mnist epoch 2/8 train 0.975 val 0.965 test 0.965
+mnist epoch 3/8 train 0.981 val 0.966 test 0.971
+mnist epoch 4/8 train 0.989 val 0.976 test 0.977
+mnist epoch 5/8 train 0.991 val 0.978 test 0.976
+mnist epoch 6/8 train 0.992 val 0.976 test 0.977
+mnist epoch 7/8 train 0.993 val 0.979 test 0.979
+mnist epoch 8/8 train 0.994 val 0.980 test 0.978
+WIDTH wide | params=1462538 val=0.980 test=0.978
+mnist epoch 1/8 train 0.970 val 0.962 test 0.964
+mnist epoch 2/8 train 0.975 val 0.966 test 0.967
+mnist epoch 3/8 train 0.984 val 0.971 test 0.972
+mnist epoch 4/8 train 0.992 val 0.978 test 0.980
+mnist epoch 5/8 train 0.992 val 0.977 test 0.979
+mnist epoch 6/8 train 0.993 val 0.979 test 0.978
+mnist epoch 7/8 train 0.993 val 0.978 test 0.979
+mnist epoch 8/8 train 0.994 val 0.980 test 0.980
+WIDTH very_wide | params=4235786 val=0.980 test=0.980
+mnist epoch 1/8 train 0.939 val 0.935 test 0.938
+mnist epoch 2/8 train 0.956 val 0.950 test 0.952
+mnist epoch 3/8 train 0.967 val 0.957 test 0.959
+mnist epoch 4/8 train 0.966 val 0.956 test 0.958
+mnist epoch 5/8 train 0.971 val 0.959 test 0.960
+mnist epoch 6/8 train 0.978 val 0.964 test 0.966
+mnist epoch 7/8 train 0.980 val 0.964 test 0.965
+mnist epoch 8/8 train 0.984 val 0.967 test 0.968
+GRID expanding_64 | val=0.967 test=0.968
+mnist epoch 1/8 train 0.950 val 0.944 test 0.946
+mnist epoch 2/8 train 0.966 val 0.955 test 0.960
+mnist epoch 3/8 train 0.975 val 0.960 test 0.966
+mnist epoch 4/8 train 0.975 val 0.963 test 0.968
+mnist epoch 5/8 train 0.979 val 0.965 test 0.965
+mnist epoch 6/8 train 0.987 val 0.974 test 0.970
+mnist epoch 7/8 train 0.984 val 0.969 test 0.969
+mnist epoch 8/8 train 0.990 val 0.973 test 0.973
+GRID expanding_128 | val=0.974 test=0.970
+mnist epoch 1/8 train 0.964 val 0.959 test 0.961
+mnist epoch 2/8 train 0.969 val 0.959 test 0.962
+mnist epoch 3/8 train 0.981 val 0.968 test 0.969
+mnist epoch 4/8 train 0.982 val 0.971 test 0.972
+mnist epoch 5/8 train 0.987 val 0.976 test 0.970
+mnist epoch 6/8 train 0.987 val 0.973 test 0.972
+mnist epoch 7/8 train 0.987 val 0.971 test 0.973
+mnist epoch 8/8 train 0.990 val 0.972 test 0.974
+GRID expanding_256 | val=0.976 test=0.970
+mnist epoch 1/8 train 0.942 val 0.935 test 0.938
+mnist epoch 2/8 train 0.960 val 0.952 test 0.955
+mnist epoch 3/8 train 0.972 val 0.960 test 0.963
+mnist epoch 4/8 train 0.975 val 0.965 test 0.968
+mnist epoch 5/8 train 0.978 val 0.965 test 0.968
+mnist epoch 6/8 train 0.983 val 0.970 test 0.968
+mnist epoch 7/8 train 0.989 val 0.973 test 0.973
+mnist epoch 8/8 train 0.985 val 0.967 test 0.970
+GRID constant_64 | val=0.973 test=0.973
+mnist epoch 1/8 train 0.950 val 0.944 test 0.947
+mnist epoch 2/8 train 0.968 val 0.961 test 0.962
+mnist epoch 3/8 train 0.980 val 0.968 test 0.971
+mnist epoch 4/8 train 0.979 val 0.969 test 0.970
+mnist epoch 5/8 train 0.986 val 0.973 test 0.972
+mnist epoch 6/8 train 0.989 val 0.975 test 0.975
+mnist epoch 7/8 train 0.988 val 0.974 test 0.973
+mnist epoch 8/8 train 0.990 val 0.975 test 0.974
+GRID constant_128 | val=0.975 test=0.975
+mnist epoch 1/8 train 0.965 val 0.961 test 0.959
+mnist epoch 2/8 train 0.972 val 0.963 test 0.966
+mnist epoch 3/8 train 0.982 val 0.968 test 0.973
+mnist epoch 4/8 train 0.985 val 0.973 test 0.972
+mnist epoch 5/8 train 0.988 val 0.973 test 0.974
+mnist epoch 6/8 train 0.991 val 0.976 test 0.975
+mnist epoch 7/8 train 0.989 val 0.973 test 0.972
+mnist epoch 8/8 train 0.994 val 0.978 test 0.978
+GRID constant_256 | val=0.978 test=0.978
+mnist epoch 1/8 train 0.942 val 0.938 test 0.941
+mnist epoch 2/8 train 0.961 val 0.954 test 0.956
+mnist epoch 3/8 train 0.974 val 0.963 test 0.966
+mnist epoch 4/8 train 0.972 val 0.963 test 0.963
+mnist epoch 5/8 train 0.982 val 0.969 test 0.971
+mnist epoch 6/8 train 0.987 val 0.971 test 0.972
+mnist epoch 7/8 train 0.981 val 0.963 test 0.966
+mnist epoch 8/8 train 0.990 val 0.974 test 0.974
+GRID narrowing_64 | val=0.974 test=0.974
+mnist epoch 1/8 train 0.961 val 0.957 test 0.958
+mnist epoch 2/8 train 0.972 val 0.963 test 0.964
+mnist epoch 3/8 train 0.979 val 0.964 test 0.968
+mnist epoch 4/8 train 0.984 val 0.971 test 0.972
+mnist epoch 5/8 train 0.986 val 0.972 test 0.970
+mnist epoch 6/8 train 0.992 val 0.976 test 0.975
+mnist epoch 7/8 train 0.990 val 0.973 test 0.972
+mnist epoch 8/8 train 0.991 val 0.974 test 0.973
+GRID narrowing_128 | val=0.976 test=0.975
+mnist epoch 1/8 train 0.967 val 0.961 test 0.961
+mnist epoch 2/8 train 0.976 val 0.967 test 0.968
+mnist epoch 3/8 train 0.985 val 0.972 test 0.976
+mnist epoch 4/8 train 0.986 val 0.975 test 0.974
+mnist epoch 5/8 train 0.988 val 0.975 test 0.973
+mnist epoch 6/8 train 0.992 val 0.979 test 0.978
+mnist epoch 7/8 train 0.993 val 0.977 test 0.976
+mnist epoch 8/8 train 0.993 val 0.975 test 0.974
+GRID narrowing_256 | val=0.979 test=0.978
+BEST WIDTH mnist: narrowing_256 val=0.979 test=0.978
+cifar10: train=42500 val=7500 test=10000, input=3072
+cifar10 epoch 1/8 train 0.441 val 0.431 test 0.432
+cifar10 epoch 2/8 train 0.477 val 0.453 test 0.457
+cifar10 epoch 3/8 train 0.508 val 0.474 test 0.471
+cifar10 epoch 4/8 train 0.514 val 0.479 test 0.468
+cifar10 epoch 5/8 train 0.547 val 0.495 test 0.490
+cifar10 epoch 6/8 train 0.557 val 0.502 test 0.495
+cifar10 epoch 7/8 train 0.573 val 0.503 test 0.495
+cifar10 epoch 8/8 train 0.581 val 0.502 test 0.498
+WIDTH narrow | params=199450 val=0.503 test=0.495
+cifar10 epoch 1/8 train 0.470 val 0.460 test 0.454
+cifar10 epoch 2/8 train 0.510 val 0.476 test 0.479
+cifar10 epoch 3/8 train 0.549 val 0.495 test 0.492
+cifar10 epoch 4/8 train 0.575 val 0.497 test 0.504
+cifar10 epoch 5/8 train 0.607 val 0.519 test 0.512
+cifar10 epoch 6/8 train 0.626 val 0.529 test 0.518
+cifar10 epoch 7/8 train 0.651 val 0.525 test 0.522
+cifar10 epoch 8/8 train 0.671 val 0.523 test 0.524
+WIDTH medium | params=828490 val=0.529 test=0.518
+cifar10 epoch 1/8 train 0.464 val 0.452 test 0.448
+cifar10 epoch 2/8 train 0.508 val 0.473 test 0.478
+cifar10 epoch 3/8 train 0.540 val 0.489 test 0.489
+cifar10 epoch 4/8 train 0.572 val 0.495 test 0.493
+cifar10 epoch 5/8 train 0.611 val 0.506 test 0.506
+cifar10 epoch 6/8 train 0.643 val 0.528 test 0.521
+cifar10 epoch 7/8 train 0.676 val 0.527 test 0.522
+cifar10 epoch 8/8 train 0.690 val 0.531 test 0.529
+WIDTH wide | params=3805450 val=0.531 test=0.529
+cifar10 epoch 1/8 train 0.456 val 0.446 test 0.442
+cifar10 epoch 2/8 train 0.507 val 0.471 test 0.476
+cifar10 epoch 3/8 train 0.525 val 0.480 test 0.475
+cifar10 epoch 4/8 train 0.565 val 0.495 test 0.492
+cifar10 epoch 5/8 train 0.606 val 0.514 test 0.513
+cifar10 epoch 6/8 train 0.630 val 0.521 test 0.518
+cifar10 epoch 7/8 train 0.675 val 0.542 test 0.537
+cifar10 epoch 8/8 train 0.665 val 0.512 test 0.517
+WIDTH very_wide | params=8921610 val=0.542 test=0.537
+cifar10 epoch 1/8 train 0.444 val 0.432 test 0.433
+cifar10 epoch 2/8 train 0.483 val 0.460 test 0.462
+cifar10 epoch 3/8 train 0.497 val 0.460 test 0.461
+cifar10 epoch 4/8 train 0.507 val 0.469 test 0.461
+cifar10 epoch 5/8 train 0.536 val 0.488 test 0.489
+cifar10 epoch 6/8 train 0.546 val 0.495 test 0.489
+cifar10 epoch 7/8 train 0.558 val 0.501 test 0.495
+cifar10 epoch 8/8 train 0.568 val 0.499 test 0.492
+GRID expanding_64 | val=0.501 test=0.495
+cifar10 epoch 1/8 train 0.467 val 0.457 test 0.450
+cifar10 epoch 2/8 train 0.506 val 0.476 test 0.477
+cifar10 epoch 3/8 train 0.528 val 0.491 test 0.484
+cifar10 epoch 4/8 train 0.562 val 0.503 test 0.486
+cifar10 epoch 5/8 train 0.585 val 0.511 test 0.505
+cifar10 epoch 6/8 train 0.593 val 0.507 test 0.495
+cifar10 epoch 7/8 train 0.621 val 0.520 test 0.506
+cifar10 epoch 8/8 train 0.639 val 0.515 test 0.507
+GRID expanding_128 | val=0.520 test=0.506
+cifar10 epoch 1/8 train 0.475 val 0.461 test 0.457
+cifar10 epoch 2/8 train 0.513 val 0.478 test 0.481
+cifar10 epoch 3/8 train 0.549 val 0.493 test 0.489
+cifar10 epoch 4/8 train 0.572 val 0.493 test 0.492
+cifar10 epoch 5/8 train 0.620 val 0.514 test 0.512
+cifar10 epoch 6/8 train 0.643 val 0.522 test 0.514
+cifar10 epoch 7/8 train 0.686 val 0.513 test 0.521
+cifar10 epoch 8/8 train 0.699 val 0.519 test 0.517
+GRID expanding_256 | val=0.522 test=0.514
+cifar10 epoch 1/8 train 0.460 val 0.448 test 0.447
+cifar10 epoch 2/8 train 0.494 val 0.464 test 0.470
+cifar10 epoch 3/8 train 0.515 val 0.475 test 0.471
+cifar10 epoch 4/8 train 0.538 val 0.483 test 0.482
+cifar10 epoch 5/8 train 0.562 val 0.496 test 0.492
+cifar10 epoch 6/8 train 0.575 val 0.503 test 0.502
+cifar10 epoch 7/8 train 0.594 val 0.508 test 0.495
+cifar10 epoch 8/8 train 0.597 val 0.508 test 0.502
+GRID constant_64 | val=0.508 test=0.495
+cifar10 epoch 1/8 train 0.463 val 0.442 test 0.444
+cifar10 epoch 2/8 train 0.506 val 0.467 test 0.478
+cifar10 epoch 3/8 train 0.541 val 0.493 test 0.485
+cifar10 epoch 4/8 train 0.568 val 0.497 test 0.490
+cifar10 epoch 5/8 train 0.594 val 0.509 test 0.501
+cifar10 epoch 6/8 train 0.620 val 0.516 test 0.517
+cifar10 epoch 7/8 train 0.643 val 0.522 test 0.519
+cifar10 epoch 8/8 train 0.666 val 0.531 test 0.525
+GRID constant_128 | val=0.531 test=0.525
+cifar10 epoch 1/8 train 0.469 val 0.454 test 0.453
+cifar10 epoch 2/8 train 0.517 val 0.473 test 0.479
+cifar10 epoch 3/8 train 0.543 val 0.491 test 0.482
+cifar10 epoch 4/8 train 0.587 val 0.512 test 0.497
+cifar10 epoch 5/8 train 0.615 val 0.513 test 0.508
+cifar10 epoch 6/8 train 0.647 val 0.525 test 0.519
+cifar10 epoch 7/8 train 0.681 val 0.534 test 0.523
+cifar10 epoch 8/8 train 0.700 val 0.527 test 0.519
+GRID constant_256 | val=0.534 test=0.523
+cifar10 epoch 1/8 train 0.458 val 0.444 test 0.451
+cifar10 epoch 2/8 train 0.497 val 0.472 test 0.468
+cifar10 epoch 3/8 train 0.534 val 0.491 test 0.486
+cifar10 epoch 4/8 train 0.551 val 0.487 test 0.483
+cifar10 epoch 5/8 train 0.585 val 0.507 test 0.507
+cifar10 epoch 6/8 train 0.594 val 0.508 test 0.503
+cifar10 epoch 7/8 train 0.625 val 0.526 test 0.521
+cifar10 epoch 8/8 train 0.625 val 0.516 test 0.506
+GRID narrowing_64 | val=0.526 test=0.521
+cifar10 epoch 1/8 train 0.472 val 0.453 test 0.461
+cifar10 epoch 2/8 train 0.518 val 0.486 test 0.486
+cifar10 epoch 3/8 train 0.549 val 0.497 test 0.495
+cifar10 epoch 4/8 train 0.576 val 0.505 test 0.503
+cifar10 epoch 5/8 train 0.606 val 0.516 test 0.508
+cifar10 epoch 6/8 train 0.635 val 0.524 test 0.524
+cifar10 epoch 7/8 train 0.661 val 0.533 test 0.525
+cifar10 epoch 8/8 train 0.674 val 0.531 test 0.527
+GRID narrowing_128 | val=0.533 test=0.525
+cifar10 epoch 1/8 train 0.465 val 0.452 test 0.453
+cifar10 epoch 2/8 train 0.511 val 0.467 test 0.473
+cifar10 epoch 3/8 train 0.545 val 0.493 test 0.489
+cifar10 epoch 4/8 train 0.579 val 0.506 test 0.499
+cifar10 epoch 5/8 train 0.611 val 0.513 test 0.506
+cifar10 epoch 6/8 train 0.652 val 0.529 test 0.528
+cifar10 epoch 7/8 train 0.678 val 0.534 test 0.530
+cifar10 epoch 8/8 train 0.691 val 0.533 test 0.520
+GRID narrowing_256 | val=0.534 test=0.530
+BEST WIDTH cifar10: narrowing_256 val=0.534 test=0.530
+
+Process finished with exit code 0

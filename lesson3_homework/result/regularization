@@ -1,0 +1,242 @@
+"C:\Users\Пользователь\Desktop\2 course\АДиИИ практика\lesson3_homework\.venv\Scripts\python.exe" "C:\Users\Пользователь\Desktop\2 course\АДиИИ практика\lesson3_homework\homework_regularization_experiments.py"
+device=cpu, quick=False
+mnist: train=51000 val=9000 test=10000, input=784
+mnist epoch 1/8 train 0.958 val 0.952 test 0.955
+mnist epoch 2/8 train 0.974 val 0.964 test 0.965
+mnist epoch 3/8 train 0.982 val 0.970 test 0.969
+mnist epoch 4/8 train 0.985 val 0.975 test 0.974
+mnist epoch 5/8 train 0.986 val 0.970 test 0.971
+mnist epoch 6/8 train 0.990 val 0.974 test 0.974
+mnist epoch 7/8 train 0.986 val 0.968 test 0.969
+mnist epoch 8/8 train 0.994 val 0.978 test 0.977
+REG none val=0.978 test=0.977 std=0.0039
+mnist epoch 1/8 train 0.961 val 0.955 test 0.957
+mnist epoch 2/8 train 0.971 val 0.961 test 0.964
+mnist epoch 3/8 train 0.980 val 0.969 test 0.973
+mnist epoch 4/8 train 0.984 val 0.971 test 0.974
+mnist epoch 5/8 train 0.983 val 0.971 test 0.970
+mnist epoch 6/8 train 0.988 val 0.975 test 0.976
+mnist epoch 7/8 train 0.992 val 0.980 test 0.977
+mnist epoch 8/8 train 0.992 val 0.976 test 0.976
+REG dropout_0.1 val=0.980 test=0.977 std=0.0019
+mnist epoch 1/8 train 0.948 val 0.940 test 0.943
+mnist epoch 2/8 train 0.966 val 0.960 test 0.960
+mnist epoch 3/8 train 0.976 val 0.967 test 0.971
+mnist epoch 4/8 train 0.981 val 0.972 test 0.975
+mnist epoch 5/8 train 0.983 val 0.974 test 0.974
+mnist epoch 6/8 train 0.987 val 0.976 test 0.976
+mnist epoch 7/8 train 0.989 val 0.978 test 0.979
+mnist epoch 8/8 train 0.990 val 0.977 test 0.978
+REG dropout_0.3 val=0.978 test=0.979 std=0.0006
+mnist epoch 1/8 train 0.938 val 0.933 test 0.939
+mnist epoch 2/8 train 0.959 val 0.952 test 0.957
+mnist epoch 3/8 train 0.966 val 0.959 test 0.963
+mnist epoch 4/8 train 0.971 val 0.962 test 0.965
+mnist epoch 5/8 train 0.974 val 0.966 test 0.968
+mnist epoch 6/8 train 0.977 val 0.969 test 0.970
+mnist epoch 7/8 train 0.979 val 0.972 test 0.972
+mnist epoch 8/8 train 0.980 val 0.969 test 0.973
+REG dropout_0.5 val=0.972 test=0.972 std=0.0014
+mnist epoch 1/8 train 0.977 val 0.966 test 0.967
+mnist epoch 2/8 train 0.984 val 0.973 test 0.973
+mnist epoch 3/8 train 0.990 val 0.977 test 0.976
+mnist epoch 4/8 train 0.994 val 0.978 test 0.980
+mnist epoch 5/8 train 0.995 val 0.978 test 0.978
+mnist epoch 6/8 train 0.995 val 0.975 test 0.977
+mnist epoch 7/8 train 0.994 val 0.977 test 0.977
+mnist epoch 8/8 train 0.997 val 0.980 test 0.980
+REG batch_norm val=0.980 test=0.980 std=0.0022
+mnist epoch 1/8 train 0.963 val 0.959 test 0.959
+mnist epoch 2/8 train 0.976 val 0.967 test 0.970
+mnist epoch 3/8 train 0.981 val 0.971 test 0.973
+mnist epoch 4/8 train 0.986 val 0.975 test 0.977
+mnist epoch 5/8 train 0.987 val 0.976 test 0.977
+mnist epoch 6/8 train 0.989 val 0.979 test 0.978
+mnist epoch 7/8 train 0.991 val 0.979 test 0.979
+mnist epoch 8/8 train 0.993 val 0.980 test 0.980
+REG batch_norm+dropout val=0.980 test=0.980 std=0.0004
+mnist epoch 1/8 train 0.961 val 0.954 test 0.956
+mnist epoch 2/8 train 0.975 val 0.965 test 0.966
+mnist epoch 3/8 train 0.983 val 0.970 test 0.972
+mnist epoch 4/8 train 0.985 val 0.973 test 0.973
+mnist epoch 5/8 train 0.987 val 0.972 test 0.972
+mnist epoch 6/8 train 0.993 val 0.977 test 0.978
+mnist epoch 7/8 train 0.987 val 0.972 test 0.972
+mnist epoch 8/8 train 0.988 val 0.973 test 0.974
+REG l2_weight_decay val=0.977 test=0.978 std=0.0022
+mnist epoch 1/8 train 0.959 val 0.955 test 0.955
+mnist epoch 2/8 train 0.970 val 0.961 test 0.962
+mnist epoch 3/8 train 0.980 val 0.970 test 0.971
+mnist epoch 4/8 train 0.983 val 0.973 test 0.976
+mnist epoch 5/8 train 0.984 val 0.974 test 0.974
+mnist epoch 6/8 train 0.985 val 0.974 test 0.975
+mnist epoch 7/8 train 0.985 val 0.977 test 0.976
+mnist epoch 8/8 train 0.982 val 0.971 test 0.974
+ADAPTIVE dropout_schedule val=0.977 test=0.976
+mnist epoch 1/8 train 0.958 val 0.953 test 0.952
+mnist epoch 2/8 train 0.970 val 0.962 test 0.960
+mnist epoch 3/8 train 0.980 val 0.969 test 0.971
+mnist epoch 4/8 train 0.984 val 0.973 test 0.976
+mnist epoch 5/8 train 0.983 val 0.974 test 0.974
+mnist epoch 6/8 train 0.987 val 0.975 test 0.976
+mnist epoch 7/8 train 0.983 val 0.972 test 0.973
+mnist epoch 8/8 train 0.986 val 0.974 test 0.977
+ADAPTIVE schedule_layerwise val=0.975 test=0.976
+mnist epoch 1/8 train 0.972 val 0.964 test 0.967
+mnist epoch 2/8 train 0.982 val 0.968 test 0.969
+mnist epoch 3/8 train 0.989 val 0.973 test 0.973
+mnist epoch 4/8 train 0.990 val 0.974 test 0.976
+mnist epoch 5/8 train 0.994 val 0.979 test 0.978
+mnist epoch 6/8 train 0.995 val 0.978 test 0.978
+mnist epoch 7/8 train 0.994 val 0.976 test 0.977
+mnist epoch 8/8 train 0.996 val 0.979 test 0.978
+ADAPTIVE bn_momentum_0.01 val=0.979 test=0.978
+mnist epoch 1/8 train 0.977 val 0.968 test 0.970
+mnist epoch 2/8 train 0.986 val 0.973 test 0.972
+mnist epoch 3/8 train 0.991 val 0.976 test 0.977
+mnist epoch 4/8 train 0.994 val 0.977 test 0.977
+mnist epoch 5/8 train 0.994 val 0.977 test 0.978
+mnist epoch 6/8 train 0.994 val 0.976 test 0.978
+mnist epoch 7/8 train 0.995 val 0.978 test 0.978
+mnist epoch 8/8 train 0.998 val 0.982 test 0.981
+ADAPTIVE bn_momentum_0.1 val=0.982 test=0.981
+mnist epoch 1/8 train 0.975 val 0.967 test 0.969
+mnist epoch 2/8 train 0.984 val 0.972 test 0.972
+mnist epoch 3/8 train 0.990 val 0.976 test 0.977
+mnist epoch 4/8 train 0.992 val 0.974 test 0.980
+mnist epoch 5/8 train 0.994 val 0.978 test 0.980
+mnist epoch 6/8 train 0.992 val 0.971 test 0.975
+mnist epoch 7/8 train 0.996 val 0.978 test 0.980
+mnist epoch 8/8 train 0.995 val 0.978 test 0.977
+ADAPTIVE bn_momentum_0.5 val=0.978 test=0.980
+mnist epoch 1/8 train 0.972 val 0.963 test 0.969
+mnist epoch 2/8 train 0.982 val 0.971 test 0.975
+mnist epoch 3/8 train 0.985 val 0.975 test 0.977
+mnist epoch 4/8 train 0.988 val 0.977 test 0.980
+mnist epoch 5/8 train 0.989 val 0.977 test 0.979
+mnist epoch 6/8 train 0.988 val 0.977 test 0.977
+mnist epoch 7/8 train 0.989 val 0.980 test 0.980
+mnist epoch 8/8 train 0.989 val 0.977 test 0.977
+ADAPTIVE combined_bn_dropout_l2 val=0.980 test=0.980
+BEST REG mnist: bn_momentum_0.1 (validation 0.982)
+cifar10: train=42500 val=7500 test=10000, input=3072
+cifar10 epoch 1/8 train 0.464 val 0.449 test 0.451
+cifar10 epoch 2/8 train 0.508 val 0.470 test 0.473
+cifar10 epoch 3/8 train 0.542 val 0.495 test 0.490
+cifar10 epoch 4/8 train 0.571 val 0.500 test 0.502
+cifar10 epoch 5/8 train 0.603 val 0.512 test 0.511
+cifar10 epoch 6/8 train 0.634 val 0.524 test 0.519
+cifar10 epoch 7/8 train 0.657 val 0.529 test 0.518
+cifar10 epoch 8/8 train 0.671 val 0.525 test 0.526
+REG none val=0.529 test=0.518 std=0.0020
+cifar10 epoch 1/8 train 0.456 val 0.447 test 0.451
+cifar10 epoch 2/8 train 0.491 val 0.472 test 0.472
+cifar10 epoch 3/8 train 0.520 val 0.481 test 0.486
+cifar10 epoch 4/8 train 0.544 val 0.501 test 0.493
+cifar10 epoch 5/8 train 0.565 val 0.509 test 0.499
+cifar10 epoch 6/8 train 0.582 val 0.521 test 0.514
+cifar10 epoch 7/8 train 0.598 val 0.527 test 0.518
+cifar10 epoch 8/8 train 0.605 val 0.529 test 0.514
+REG dropout_0.1 val=0.529 test=0.514 std=0.0034
+cifar10 epoch 1/8 train 0.417 val 0.414 test 0.417
+cifar10 epoch 2/8 train 0.447 val 0.437 test 0.440
+cifar10 epoch 3/8 train 0.472 val 0.457 test 0.463
+cifar10 epoch 4/8 train 0.493 val 0.472 test 0.472
+cifar10 epoch 5/8 train 0.506 val 0.477 test 0.477
+cifar10 epoch 6/8 train 0.522 val 0.495 test 0.494
+cifar10 epoch 7/8 train 0.531 val 0.493 test 0.489
+cifar10 epoch 8/8 train 0.546 val 0.500 test 0.500
+REG dropout_0.3 val=0.500 test=0.500 std=0.0027
+cifar10 epoch 1/8 train 0.366 val 0.363 test 0.363
+cifar10 epoch 2/8 train 0.393 val 0.389 test 0.390
+cifar10 epoch 3/8 train 0.417 val 0.407 test 0.413
+cifar10 epoch 4/8 train 0.428 val 0.419 test 0.422
+cifar10 epoch 5/8 train 0.443 val 0.431 test 0.437
+cifar10 epoch 6/8 train 0.453 val 0.441 test 0.441
+cifar10 epoch 7/8 train 0.455 val 0.436 test 0.445
+cifar10 epoch 8/8 train 0.469 val 0.456 test 0.454
+REG dropout_0.5 val=0.456 test=0.454 std=0.0084
+cifar10 epoch 1/8 train 0.480 val 0.464 test 0.464
+cifar10 epoch 2/8 train 0.531 val 0.492 test 0.498
+cifar10 epoch 3/8 train 0.564 val 0.513 test 0.514
+cifar10 epoch 4/8 train 0.577 val 0.511 test 0.502
+cifar10 epoch 5/8 train 0.612 val 0.527 test 0.522
+cifar10 epoch 6/8 train 0.628 val 0.532 test 0.526
+cifar10 epoch 7/8 train 0.650 val 0.535 test 0.533
+cifar10 epoch 8/8 train 0.667 val 0.543 test 0.539
+REG batch_norm val=0.543 test=0.539 std=0.0043
+cifar10 epoch 1/8 train 0.435 val 0.429 test 0.432
+cifar10 epoch 2/8 train 0.478 val 0.458 test 0.469
+cifar10 epoch 3/8 train 0.504 val 0.485 test 0.488
+cifar10 epoch 4/8 train 0.512 val 0.493 test 0.489
+cifar10 epoch 5/8 train 0.540 val 0.509 test 0.512
+cifar10 epoch 6/8 train 0.554 val 0.523 test 0.523
+cifar10 epoch 7/8 train 0.564 val 0.525 test 0.521
+cifar10 epoch 8/8 train 0.573 val 0.529 test 0.525
+REG batch_norm+dropout val=0.529 test=0.525 std=0.0026
+cifar10 epoch 1/8 train 0.467 val 0.455 test 0.457
+cifar10 epoch 2/8 train 0.517 val 0.474 test 0.483
+cifar10 epoch 3/8 train 0.546 val 0.496 test 0.498
+cifar10 epoch 4/8 train 0.564 val 0.497 test 0.492
+cifar10 epoch 5/8 train 0.600 val 0.512 test 0.508
+cifar10 epoch 6/8 train 0.620 val 0.521 test 0.529
+cifar10 epoch 7/8 train 0.650 val 0.530 test 0.521
+cifar10 epoch 8/8 train 0.666 val 0.533 test 0.528
+REG l2_weight_decay val=0.533 test=0.528 std=0.0050
+cifar10 epoch 1/8 train 0.456 val 0.451 test 0.454
+cifar10 epoch 2/8 train 0.493 val 0.471 test 0.472
+cifar10 epoch 3/8 train 0.504 val 0.487 test 0.479
+cifar10 epoch 4/8 train 0.518 val 0.489 test 0.482
+cifar10 epoch 5/8 train 0.523 val 0.495 test 0.495
+cifar10 epoch 6/8 train 0.514 val 0.481 test 0.486
+cifar10 epoch 7/8 train 0.512 val 0.482 test 0.479
+cifar10 epoch 8/8 train 0.508 val 0.479 test 0.473
+ADAPTIVE dropout_schedule val=0.495 test=0.495
+cifar10 epoch 1/8 train 0.456 val 0.446 test 0.448
+cifar10 epoch 2/8 train 0.489 val 0.464 test 0.472
+cifar10 epoch 3/8 train 0.511 val 0.485 test 0.473
+cifar10 epoch 4/8 train 0.527 val 0.492 test 0.490
+cifar10 epoch 5/8 train 0.536 val 0.499 test 0.497
+cifar10 epoch 6/8 train 0.543 val 0.501 test 0.501
+cifar10 epoch 7/8 train 0.534 val 0.491 test 0.495
+cifar10 epoch 8/8 train 0.535 val 0.501 test 0.492
+ADAPTIVE schedule_layerwise val=0.501 test=0.501
+cifar10 epoch 1/8 train 0.473 val 0.465 test 0.459
+cifar10 epoch 2/8 train 0.531 val 0.498 test 0.494
+cifar10 epoch 3/8 train 0.566 val 0.510 test 0.506
+cifar10 epoch 4/8 train 0.574 val 0.511 test 0.501
+cifar10 epoch 5/8 train 0.623 val 0.529 test 0.531
+cifar10 epoch 6/8 train 0.634 val 0.528 test 0.535
+cifar10 epoch 7/8 train 0.647 val 0.540 test 0.534
+cifar10 epoch 8/8 train 0.665 val 0.542 test 0.532
+ADAPTIVE bn_momentum_0.01 val=0.542 test=0.532
+cifar10 epoch 1/8 train 0.473 val 0.469 test 0.459
+cifar10 epoch 2/8 train 0.530 val 0.494 test 0.488
+cifar10 epoch 3/8 train 0.563 val 0.510 test 0.510
+cifar10 epoch 4/8 train 0.581 val 0.519 test 0.509
+cifar10 epoch 5/8 train 0.606 val 0.530 test 0.519
+cifar10 epoch 6/8 train 0.626 val 0.533 test 0.528
+cifar10 epoch 7/8 train 0.658 val 0.538 test 0.534
+cifar10 epoch 8/8 train 0.673 val 0.543 test 0.541
+ADAPTIVE bn_momentum_0.1 val=0.543 test=0.541
+cifar10 epoch 1/8 train 0.454 val 0.439 test 0.442
+cifar10 epoch 2/8 train 0.486 val 0.453 test 0.463
+cifar10 epoch 3/8 train 0.530 val 0.483 test 0.480
+cifar10 epoch 4/8 train 0.493 val 0.448 test 0.442
+cifar10 epoch 5/8 train 0.545 val 0.476 test 0.479
+cifar10 epoch 6/8 train 0.552 val 0.479 test 0.485
+cifar10 epoch 7/8 train 0.613 val 0.518 test 0.514
+cifar10 epoch 8/8 train 0.613 val 0.509 test 0.506
+ADAPTIVE bn_momentum_0.5 val=0.518 test=0.514
+cifar10 epoch 1/8 train 0.463 val 0.455 test 0.457
+cifar10 epoch 2/8 train 0.515 val 0.480 test 0.491
+cifar10 epoch 3/8 train 0.532 val 0.499 test 0.505
+cifar10 epoch 4/8 train 0.541 val 0.504 test 0.507
+cifar10 epoch 5/8 train 0.547 val 0.515 test 0.512
+cifar10 epoch 6/8 train 0.556 val 0.515 test 0.522
+cifar10 epoch 7/8 train 0.555 val 0.520 test 0.519
+cifar10 epoch 8/8 train 0.556 val 0.519 test 0.522
+ADAPTIVE combined_bn_dropout_l2 val=0.520 test=0.519
+BEST REG cifar10: bn_momentum_0.1 (validation 0.543)
+
+Process finished with exit code 0
