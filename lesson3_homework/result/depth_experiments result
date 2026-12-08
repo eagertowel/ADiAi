@@ -1,0 +1,162 @@
+"C:\Users\Пользователь\Desktop\2 course\АДиИИ практика\lesson3_homework\.venv\Scripts\python.exe" "C:\Users\Пользователь\Desktop\2 course\АДиИИ практика\lesson3_homework\homework_depth_experiments.py"
+device=cpu, quick=False
+mnist: train=51000 val=9000 test=10000, input=784
+mnist epoch 1/8 train 0.910 val 0.906 test 0.912
+mnist epoch 2/8 train 0.919 val 0.914 test 0.919
+mnist epoch 3/8 train 0.923 val 0.917 test 0.923
+mnist epoch 4/8 train 0.923 val 0.914 test 0.917
+mnist epoch 5/8 train 0.925 val 0.917 test 0.921
+mnist epoch 6/8 train 0.928 val 0.918 test 0.921
+mnist epoch 7/8 train 0.929 val 0.920 test 0.923
+mnist epoch 8/8 train 0.931 val 0.919 test 0.923
+DEPTH 1 linear | val=0.920 test=0.923 time=94.4s
+mnist epoch 1/8 train 0.949 val 0.942 test 0.946
+mnist epoch 2/8 train 0.965 val 0.954 test 0.957
+mnist epoch 3/8 train 0.979 val 0.967 test 0.969
+mnist epoch 4/8 train 0.977 val 0.966 test 0.967
+mnist epoch 5/8 train 0.984 val 0.970 test 0.973
+mnist epoch 6/8 train 0.988 val 0.973 test 0.975
+mnist epoch 7/8 train 0.990 val 0.975 test 0.974
+mnist epoch 8/8 train 0.992 val 0.974 test 0.973
+DEPTH 2 linear | val=0.975 test=0.974 time=92.4s
+mnist epoch 1/8 train 0.956 val 0.950 test 0.952
+mnist epoch 2/8 train 0.970 val 0.962 test 0.965
+mnist epoch 3/8 train 0.979 val 0.966 test 0.969
+mnist epoch 4/8 train 0.981 val 0.971 test 0.969
+mnist epoch 5/8 train 0.986 val 0.971 test 0.972
+mnist epoch 6/8 train 0.990 val 0.974 test 0.974
+mnist epoch 7/8 train 0.991 val 0.975 test 0.975
+mnist epoch 8/8 train 0.994 val 0.977 test 0.976
+DEPTH 3 linear | val=0.977 test=0.976 time=95.9s
+mnist epoch 1/8 train 0.952 val 0.947 test 0.948
+mnist epoch 2/8 train 0.962 val 0.955 test 0.958
+mnist epoch 3/8 train 0.979 val 0.968 test 0.970
+mnist epoch 4/8 train 0.979 val 0.969 test 0.969
+mnist epoch 5/8 train 0.985 val 0.972 test 0.973
+mnist epoch 6/8 train 0.987 val 0.972 test 0.971
+mnist epoch 7/8 train 0.983 val 0.965 test 0.969
+mnist epoch 8/8 train 0.990 val 0.972 test 0.973
+DEPTH 5 linear | val=0.972 test=0.973 time=98.1s
+mnist epoch 1/8 train 0.939 val 0.932 test 0.934
+mnist epoch 2/8 train 0.964 val 0.955 test 0.956
+mnist epoch 3/8 train 0.977 val 0.965 test 0.968
+mnist epoch 4/8 train 0.977 val 0.966 test 0.966
+mnist epoch 5/8 train 0.984 val 0.974 test 0.971
+mnist epoch 6/8 train 0.988 val 0.972 test 0.974
+mnist epoch 7/8 train 0.987 val 0.972 test 0.971
+mnist epoch 8/8 train 0.991 val 0.975 test 0.973
+DEPTH 7 linear | val=0.975 test=0.973 time=98.2s
+mnist: лучшая глубина по validation = 3
+mnist epoch 1/8 train 0.956 val 0.952 test 0.952
+mnist epoch 2/8 train 0.970 val 0.962 test 0.962
+mnist epoch 3/8 train 0.981 val 0.969 test 0.970
+mnist epoch 4/8 train 0.980 val 0.971 test 0.971
+mnist epoch 5/8 train 0.985 val 0.971 test 0.971
+mnist epoch 6/8 train 0.988 val 0.973 test 0.973
+mnist epoch 7/8 train 0.991 val 0.975 test 0.974
+mnist epoch 8/8 train 0.994 val 0.975 test 0.977
+mnist epoch 1/8 train 0.946 val 0.940 test 0.943
+mnist epoch 2/8 train 0.965 val 0.956 test 0.959
+mnist epoch 3/8 train 0.975 val 0.965 test 0.968
+mnist epoch 4/8 train 0.978 val 0.967 test 0.972
+mnist epoch 5/8 train 0.981 val 0.973 test 0.971
+mnist epoch 6/8 train 0.985 val 0.974 test 0.973
+mnist epoch 7/8 train 0.987 val 0.976 test 0.976
+mnist epoch 8/8 train 0.987 val 0.976 test 0.976
+mnist epoch 1/8 train 0.974 val 0.966 test 0.969
+mnist epoch 2/8 train 0.985 val 0.972 test 0.972
+mnist epoch 3/8 train 0.991 val 0.975 test 0.976
+mnist epoch 4/8 train 0.993 val 0.977 test 0.979
+mnist epoch 5/8 train 0.995 val 0.979 test 0.979
+mnist epoch 6/8 train 0.994 val 0.976 test 0.976
+mnist epoch 7/8 train 0.996 val 0.979 test 0.977
+mnist epoch 8/8 train 0.996 val 0.977 test 0.978
+mnist epoch 1/8 train 0.958 val 0.951 test 0.956
+mnist epoch 2/8 train 0.972 val 0.963 test 0.967
+mnist epoch 3/8 train 0.978 val 0.967 test 0.972
+mnist epoch 4/8 train 0.983 val 0.973 test 0.974
+mnist epoch 5/8 train 0.985 val 0.973 test 0.975
+mnist epoch 6/8 train 0.987 val 0.975 test 0.977
+mnist epoch 7/8 train 0.989 val 0.976 test 0.978
+mnist epoch 8/8 train 0.990 val 0.977 test 0.977
+cifar10: train=42500 val=7500 test=10000, input=3072
+cifar10 epoch 1/8 train 0.359 val 0.353 test 0.340
+cifar10 epoch 2/8 train 0.346 val 0.329 test 0.324
+cifar10 epoch 3/8 train 0.380 val 0.357 test 0.351
+cifar10 epoch 4/8 train 0.357 val 0.323 test 0.316
+cifar10 epoch 5/8 train 0.401 val 0.365 test 0.348
+cifar10 epoch 6/8 train 0.393 val 0.353 test 0.351
+cifar10 epoch 7/8 train 0.396 val 0.351 test 0.348
+cifar10 epoch 8/8 train 0.401 val 0.361 test 0.346
+DEPTH 1 linear | val=0.365 test=0.348 time=84.3s
+cifar10 epoch 1/8 train 0.473 val 0.454 test 0.447
+cifar10 epoch 2/8 train 0.505 val 0.465 test 0.471
+cifar10 epoch 3/8 train 0.534 val 0.483 test 0.486
+cifar10 epoch 4/8 train 0.551 val 0.483 test 0.478
+cifar10 epoch 5/8 train 0.581 val 0.499 test 0.495
+cifar10 epoch 6/8 train 0.605 val 0.510 test 0.505
+cifar10 epoch 7/8 train 0.616 val 0.516 test 0.508
+cifar10 epoch 8/8 train 0.619 val 0.507 test 0.507
+DEPTH 2 linear | val=0.516 test=0.508 time=91.0s
+cifar10 epoch 1/8 train 0.479 val 0.466 test 0.462
+cifar10 epoch 2/8 train 0.518 val 0.477 test 0.479
+cifar10 epoch 3/8 train 0.538 val 0.498 test 0.486
+cifar10 epoch 4/8 train 0.566 val 0.499 test 0.491
+cifar10 epoch 5/8 train 0.603 val 0.511 test 0.509
+cifar10 epoch 6/8 train 0.622 val 0.519 test 0.513
+cifar10 epoch 7/8 train 0.648 val 0.519 test 0.517
+cifar10 epoch 8/8 train 0.656 val 0.527 test 0.517
+DEPTH 3 linear | val=0.527 test=0.517 time=91.9s
+cifar10 epoch 1/8 train 0.458 val 0.445 test 0.448
+cifar10 epoch 2/8 train 0.505 val 0.475 test 0.477
+cifar10 epoch 3/8 train 0.530 val 0.495 test 0.488
+cifar10 epoch 4/8 train 0.565 val 0.500 test 0.496
+cifar10 epoch 5/8 train 0.592 val 0.513 test 0.503
+cifar10 epoch 6/8 train 0.612 val 0.511 test 0.510
+cifar10 epoch 7/8 train 0.639 val 0.526 test 0.519
+cifar10 epoch 8/8 train 0.646 val 0.526 test 0.511
+DEPTH 5 linear | val=0.526 test=0.519 time=93.9s
+cifar10 epoch 1/8 train 0.428 val 0.423 test 0.423
+cifar10 epoch 2/8 train 0.471 val 0.451 test 0.452
+cifar10 epoch 3/8 train 0.525 val 0.489 test 0.488
+cifar10 epoch 4/8 train 0.541 val 0.487 test 0.487
+cifar10 epoch 5/8 train 0.574 val 0.509 test 0.509
+cifar10 epoch 6/8 train 0.601 val 0.518 test 0.519
+cifar10 epoch 7/8 train 0.624 val 0.525 test 0.517
+cifar10 epoch 8/8 train 0.631 val 0.513 test 0.512
+DEPTH 7 linear | val=0.525 test=0.517 time=96.2s
+cifar10: лучшая глубина по validation = 3
+cifar10 epoch 1/8 train 0.473 val 0.454 test 0.456
+cifar10 epoch 2/8 train 0.520 val 0.474 test 0.485
+cifar10 epoch 3/8 train 0.548 val 0.497 test 0.496
+cifar10 epoch 4/8 train 0.573 val 0.504 test 0.500
+cifar10 epoch 5/8 train 0.596 val 0.500 test 0.500
+cifar10 epoch 6/8 train 0.610 val 0.502 test 0.502
+cifar10 epoch 7/8 train 0.642 val 0.514 test 0.511
+cifar10 epoch 8/8 train 0.653 val 0.512 test 0.513
+cifar10 epoch 1/8 train 0.431 val 0.422 test 0.430
+cifar10 epoch 2/8 train 0.462 val 0.450 test 0.456
+cifar10 epoch 3/8 train 0.488 val 0.464 test 0.463
+cifar10 epoch 4/8 train 0.494 val 0.465 test 0.467
+cifar10 epoch 5/8 train 0.514 val 0.481 test 0.481
+cifar10 epoch 6/8 train 0.524 val 0.490 test 0.492
+cifar10 epoch 7/8 train 0.528 val 0.488 test 0.488
+cifar10 epoch 8/8 train 0.534 val 0.498 test 0.492
+cifar10 epoch 1/8 train 0.477 val 0.459 test 0.459
+cifar10 epoch 2/8 train 0.530 val 0.501 test 0.497
+cifar10 epoch 3/8 train 0.559 val 0.507 test 0.513
+cifar10 epoch 4/8 train 0.569 val 0.511 test 0.503
+cifar10 epoch 5/8 train 0.599 val 0.533 test 0.525
+cifar10 epoch 6/8 train 0.607 val 0.523 test 0.523
+cifar10 epoch 7/8 train 0.623 val 0.535 test 0.531
+cifar10 epoch 8/8 train 0.638 val 0.535 test 0.529
+cifar10 epoch 1/8 train 0.441 val 0.434 test 0.439
+cifar10 epoch 2/8 train 0.486 val 0.466 test 0.471
+cifar10 epoch 3/8 train 0.511 val 0.489 test 0.487
+cifar10 epoch 4/8 train 0.519 val 0.493 test 0.493
+cifar10 epoch 5/8 train 0.534 val 0.503 test 0.505
+cifar10 epoch 6/8 train 0.551 val 0.514 test 0.510
+cifar10 epoch 7/8 train 0.559 val 0.513 test 0.516
+cifar10 epoch 8/8 train 0.570 val 0.518 test 0.525
+
+Process finished with exit code 0

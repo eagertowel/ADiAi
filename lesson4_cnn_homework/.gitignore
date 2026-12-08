@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.idea/
+.vscode/
+*.py[cod]
+*.pth
+*.pt
+*.log
+.DS_Store
+# Large input datasets are downloaded locally.
+data/
+# Keep results/*.csv and plots/*.png tracked for review.
